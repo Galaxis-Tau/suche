@@ -1,0 +1,37 @@
+{
+  "suche": {
+    "plz": "44269",
+    "radius_km": 10,
+    "min_zimmer": 4,
+    "wunsch_zimmer": 4.5,
+    "min_flaeche_m2": 90,
+    "wunsch_flaeche_m2": 100,
+    "max_gesamt_warm_eur": 2000,
+    "ziel_spanne_eur": [1500, 1800],
+    "aussenflaeche_pflicht": true
+  },
+  "energiepreise_ct_kwh": {
+    "_quelle": "Stand Dez. 2026. Gas: BDEW Quick-Check 25.11.2026 (Neuverträge 14,9 ct). Fernwärme: vzbv, Median MFH 17 ct (Aug. 2026). Heizöl: ca. 158 €/100 l = ca. 15,8 ct/kWh (Mitte Dez. 2026). Strom: BDEW 40,4 ct. Wärmepumpe: Strompreis / JAZ 3. Pellets: Schätzwert.",
+    "gas": 14.9,
+    "fernwaerme": 17.0,
+    "oel": 15.8,
+    "strom_direkt": 40.4,
+    "waermepumpe": 13.5,
+    "pellets": 8.0,
+    "unbekannt": 14.9
+  },
+  "annahmen": {
+    "kalte_betriebskosten_eur_m2": 2.8,
+    "kennwert_unbekannt_kwh_m2a": 140,
+    "kennwert_je_klasse": {
+      "A+": 25, "A": 40, "B": 63, "C": 88, "D": 113,
+      "E": 145, "F": 180, "G": 225, "H": 275
+    }
+  },
+  "scraper": {
+    "user_agent": "Mozilla/5.0 (compatible; WohnungsRadar/1.0; private Wohnungssuche, 1x taeglich)",
+    "pause_sekunden": [3, 6],
+    "max_detailseiten_pro_lauf": 60,
+    "max_seiten_pro_quelle": 9
+  }
+}

@@ -1,0 +1,47 @@
+name: Wohnungen täglich abrufen
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # täglich 05:17 UTC = 06:17 Uhr (Winter) / 07:17 Uhr (Sommer)
+  workflow_dispatch: {}     # manuell starten: Actions → "Run workflow"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Abhängigkeiten
+        run: pip install -r requirements.txt
+
+      - name: Portale abfragen
+        run: python scraper/scrape.py
+
+      - name: Ergebnis speichern
+        run: |
+          git config user.name  "wohnungsradar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/listings.json site/listings.json
+          git diff --cached --quiet || git commit -m "Wohnungen aktualisiert $(date +%F)"
+          git push
+
+      # Nur nötig, wenn Netlify NICHT direkt mit dem GitHub-Repo verknüpft ist (siehe README, Weg B)
+      - name: Auf Netlify veröffentlichen
+        if: ${{ env.NETLIFY_AUTH_TOKEN != '' && env.NETLIFY_SITE_ID != '' }}
+        run: npx --yes netlify-cli@17 deploy --prod --dir=site --message "Täglicher Lauf"

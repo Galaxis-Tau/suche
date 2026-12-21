@@ -1,0 +1,498 @@
+{
+ "aktualisiert": "2026-12-20T16:05:46+00:00",
+ "suche": {
+  "plz": "44269",
+  "radius_km": 10,
+  "min_zimmer": 4,
+  "wunsch_zimmer": 4.5,
+  "min_flaeche_m2": 90,
+  "wunsch_flaeche_m2": 100,
+  "max_gesamt_warm_eur": 2000,
+  "ziel_spanne_eur": [
+   1500,
+   1800
+  ],
+  "aussenflaeche_pflicht": true
+ },
+ "energiepreise": {
+  "_quelle": "Stand Dez. 2026. Gas: BDEW Quick-Check 25.11.2026 (Neuverträge 14,9 ct). Fernwärme: vzbv, Median MFH 17 ct (Aug. 2026). Heizöl: ca. 158 €/100 l = ca. 15,8 ct/kWh (Mitte Dez. 2026). Strom: BDEW 40,4 ct. Wärmepumpe: Strompreis / JAZ 3. Pellets: Schätzwert.",
+  "gas": 14.9,
+  "fernwaerme": 17.0,
+  "oel": 15.8,
+  "strom_direkt": 40.4,
+  "waermepumpe": 13.5,
+  "pellets": 8.0,
+  "unbekannt": 14.9
+ },
+ "annahmen": {
+  "kalte_betriebskosten_eur_m2": 2.8,
+  "kennwert_unbekannt_kwh_m2a": 140,
+  "kennwert_je_klasse": {
+   "A+": 25,
+   "A": 40,
+   "B": 63,
+   "C": 88,
+   "D": 113,
+   "E": 145,
+   "F": 180,
+   "G": 225,
+   "H": 275
+  }
+ },
+ "quellen": [
+  {
+   "name": "Kleinanzeigen",
+   "suchlink": "https://www.kleinanzeigen.de/s-wohnung-mieten/44269/preis::2000/c203l1089r10+wohnung_mieten.qm_d:90%2C+wohnung_mieten.zimmer_d:4%2C",
+   "status": "ok",
+   "anzahl": 12,
+   "meldung": "Vorschau-Daten (Startbestand). Der erste automatische Lauf ersetzt sie."
+  },
+  {
+   "name": "ImmoScout24",
+   "suchlink": "https://www.immobilienscout24.de/Suche/radius/wohnung-mieten?centerofsearchaddress=Dortmund;44269;;;;&geocoordinates=51.4778;7.5236;10.0&price=-2000.0&livingspace=90.0-&numberofrooms=4.0-&sorting=2",
+   "status": "ausstehend",
+   "anzahl": 0,
+   "meldung": "Noch nicht gelaufen"
+  },
+  {
+   "name": "Immowelt",
+   "suchlink": "https://www.immowelt.de/suche/44269/wohnungen/mieten?r=10&ami=90&rmi=4&pma=2000&order=DateDesc",
+   "status": "ausstehend",
+   "anzahl": 0,
+   "meldung": "Noch nicht gelaufen"
+  }
+ ],
+ "anzeigen": [
+  {
+   "id": "ka:3583372798",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helle-maisonette-whg-m-balkon-u-garten-in-dortmund-berghofen/3583372798-203-27773",
+   "titel": "Helle Maisonette-Whg. m. Balkon u. Garten in Dortmund-Berghofen",
+   "ort": "44269 Berghofen",
+   "entfernung": "1 km",
+   "flaeche": 120,
+   "zimmer": 4.5,
+   "kalt": 1050,
+   "bild": null,
+   "anbieter": "Von Privat",
+   "aussen": {
+    "balkon": true,
+    "garten": true
+   },
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1050,
+    "betriebskosten": 336,
+    "energie_monat": 209,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 1595,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-20T06:10:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3565180281",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/6-zimmer-wohnung-naehe-phoenix-see/3565180281-203-27773",
+   "titel": "6 Zimmer Wohnung | Nähe Phoenix See",
+   "ort": "44269 Berghofen",
+   "entfernung": "0.8 km",
+   "flaeche": 126,
+   "zimmer": 6,
+   "kalt": 1560,
+   "bild": null,
+   "anbieter": "Von Privat",
+   "aussen": {},
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1560,
+    "betriebskosten": 353,
+    "energie_monat": 219,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 2132,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-20T06:11:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3538860797",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kernsanierte-erdgeschosswohnung-inmitten-bester-infrastruktur-/3538860797-203-28133",
+   "titel": "Kernsanierte Erdgeschosswohnung inmitten bester Infrastruktur!",
+   "ort": "44267 Höchsten",
+   "entfernung": "3 km",
+   "flaeche": 135,
+   "zimmer": 5,
+   "kalt": 1600,
+   "bild": null,
+   "anbieter": "NICASA by Siebert Immobilien GmbH",
+   "aussen": {},
+   "eg": true,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1600,
+    "betriebskosten": 378,
+    "energie_monat": 235,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 2213,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-20T06:12:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3598183631",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helle-108-m2-wohnung-mit-balkon-in-anliegerstrasse/3598183631-203-1099",
+   "titel": "Helle 108 m2 Wohnung mit Balkon in Anliegerstraße",
+   "ort": "44287 Aplerbeck",
+   "entfernung": "3 km",
+   "flaeche": 108,
+   "zimmer": 4.5,
+   "kalt": 1360,
+   "bild": null,
+   "anbieter": "Von Privat",
+   "aussen": {
+    "balkon": true
+   },
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1360,
+    "betriebskosten": 302,
+    "energie_monat": 188,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 1850,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-19T06:13:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3591371273",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zuhause-mit-5-zimmern-in-dortmund-hoerde/3591371273-203-1087",
+   "titel": "Zuhause mit 5 Zimmern in Dortmund Hörde",
+   "ort": "44263 Hörde",
+   "entfernung": "3 km",
+   "flaeche": 110,
+   "zimmer": 5,
+   "kalt": 1400,
+   "bild": null,
+   "anbieter": "Von Privat",
+   "aussen": {},
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1400,
+    "betriebskosten": 308,
+    "energie_monat": 191,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 1899,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-19T06:14:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3574599892",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/top-exklusive-studiowohnung-in-schoener-lage-von-dortmund-wellinghofen/3574599892-203-1086",
+   "titel": "Top exklusive Studiowohnung in schöner Lage von Dortmund Wellinghofen",
+   "ort": "44265 Holzen",
+   "entfernung": "3 km",
+   "flaeche": 130,
+   "zimmer": 4.5,
+   "kalt": 1800,
+   "bild": null,
+   "anbieter": "",
+   "aussen": {},
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1800,
+    "betriebskosten": 364,
+    "energie_monat": 226,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 2390,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-19T06:15:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3593405916",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/familienfreundliche-100m2-whg-mit-blick-ins-gruene-herdecke/3593405916-203-1423",
+   "titel": "Familienfreundliche 100m2 Whg.mit Blick ins Grüne-Herdecke",
+   "ort": "58313 Herdecke",
+   "entfernung": "9 km",
+   "flaeche": 100,
+   "zimmer": 4.5,
+   "kalt": 1150,
+   "bild": null,
+   "anbieter": "Von Privat",
+   "aussen": {},
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1150,
+    "betriebskosten": 280,
+    "energie_monat": 174,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 1604,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-19T06:16:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3601122075",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/4-5-zi-maisonette-115-m-balkon-aufzug-2-baeder-spielplatz/3601122075-203-1423",
+   "titel": "4,5-Zi.-Maisonette, 115 m², Balkon, Aufzug, 2 Bäder, Spielplatz",
+   "ort": "58313 Herdecke",
+   "entfernung": "ca. 10 km",
+   "flaeche": 115,
+   "zimmer": 4.5,
+   "kalt": 1090,
+   "bild": null,
+   "anbieter": "Von Privat",
+   "aussen": {
+    "balkon": true
+   },
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1090,
+    "betriebskosten": 322,
+    "energie_monat": 200,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 1612,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-19T06:17:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3594170815",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/grosse-5-zimmer-wohnung-in-herdecke-114-qm-ab-sofort-verfuegbar/3594170815-203-1423",
+   "titel": "Große 5 Zimmer Wohnung in Herdecke 114 qm ab sofort verfügbar",
+   "ort": "58313 Herdecke",
+   "entfernung": "ca. 10 km",
+   "flaeche": 114,
+   "zimmer": 5,
+   "kalt": 1300,
+   "bild": null,
+   "anbieter": "Von Privat",
+   "aussen": {},
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1300,
+    "betriebskosten": 319,
+    "energie_monat": 198,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 1817,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-19T06:18:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3589144272",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-wohnen-auf-zwei-ebenen/3589144272-203-1371",
+   "titel": "Großzügiges Wohnen auf zwei Ebenen",
+   "ort": "59439 Holzwickede",
+   "entfernung": "6 km",
+   "flaeche": 120,
+   "zimmer": 4.5,
+   "kalt": 1450,
+   "bild": null,
+   "anbieter": "Von Privat",
+   "aussen": {},
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1450,
+    "betriebskosten": 336,
+    "energie_monat": 209,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 1995,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-19T06:19:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3552672403",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/terrassenwohnung-172qm-wohnung-holzwickede-anmietung-kauf/3552672403-203-1371",
+   "titel": "Terrassenwohnung 172qm Wohnung Holzwickede ANMIETUNG / KAUF",
+   "ort": "59439 Holzwickede",
+   "entfernung": "5 km",
+   "flaeche": 172,
+   "zimmer": 5,
+   "kalt": 1450,
+   "bild": null,
+   "anbieter": "Von Privat",
+   "aussen": {
+    "terrasse": true
+   },
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1450,
+    "betriebskosten": 482,
+    "energie_monat": 299,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 2231,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-19T06:20:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3588352737",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnen-auf-zwei-ebenen-lichtdurchflutete-maisonettewohnung-mit-grosszuegiger-dachterrasse/3588352737-203-17430",
+   "titel": "Wohnen auf zwei Ebenen - Lichtdurchflutete Maisonettewohnung mit großzügiger Dachterrasse",
+   "ort": "44227 Persebeck",
+   "entfernung": "10 km",
+   "flaeche": 148,
+   "zimmer": 5.5,
+   "kalt": 1332,
+   "bild": null,
+   "anbieter": "Engel & Völkers Dortmund",
+   "aussen": {
+    "terrasse": true
+   },
+   "eg": false,
+   "heizung": null,
+   "kosten": {
+    "kalt": 1332,
+    "betriebskosten": 414,
+    "energie_monat": 257,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 2003,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-19T06:21:00+00:00",
+   "lastSeen": "2026-12-20T16:05:46+00:00",
+   "aktiv": true
+  }
+ ]
+}
