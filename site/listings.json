@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T07:14:39+00:00",
+ "aktualisiert": "2026-12-22T12:48:23+00:00",
  "suche": {
   "plz": "44269",
   "radius_km": 10,
@@ -44,9 +44,9 @@
    "name": "Kleinanzeigen",
    "suchlink": "https://www.kleinanzeigen.de/s-wohnung-mieten/44269/preis::2000/c203l1089r10+wohnung_mieten.qm_d:90%2C+wohnung_mieten.zimmer_d:4%2C",
    "status": "ok",
-   "anzahl": 38,
+   "anzahl": 39,
    "meldung": "",
-   "dauer_s": 293.9
+   "dauer_s": 88.7
   },
   {
    "name": "ImmoScout24",
@@ -54,7 +54,7 @@
    "status": "blockiert",
    "anzahl": 0,
    "meldung": "Portal hat den automatischen Abruf abgelehnt (HTTP 401). Bitte Suchlink manuell öffnen.",
-   "dauer_s": 0.0
+   "dauer_s": 0.1
   },
   {
    "name": "Immowelt",
@@ -62,10 +62,182 @@
    "status": "ok",
    "anzahl": 15,
    "meldung": "",
-   "dauer_s": 7.6
+   "dauer_s": 7.3
   }
  ],
  "anzeigen": [
+  {
+   "id": "ka:3605662690",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/4-5-zimmer-maisonette-wohnung-mit-panoramablick/3605662690-203-1916",
+   "titel": "4,5 Zimmer Maisonette-Wohnung mit Panoramablick",
+   "ort": "58239 Schwerte",
+   "entfernung": "3 km",
+   "flaeche": 105.0,
+   "zimmer": 4.5,
+   "kalt": 1155.0,
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/cac707c3-9efd-4aa7-99fb-e312ad8c28c0?rule=$_2.AUTO",
+   "anbieter": "Von Privat",
+   "aussen": {
+    "balkon": true
+   },
+   "eg": false,
+   "nebenkosten": 200.0,
+   "heizkosten": 0.0,
+   "warm_anzeige": 1355.0,
+   "etage": "3",
+   "verfuegbar": "März 2027",
+   "kennwert": null,
+   "klasse": null,
+   "heizung": "gas",
+   "beschreibung": "Willkommen in Ihrem neuen Zuhause – einer luxuriösen, vollständig sanierten Maisonettewohnung in ruhiger und grüner Lage von Schwerte. Die Wohnung wurde 2020–2021 umfassend modernisiert und wird vor Ihrem Einzug nochmals renoviert übergeben. Sie vereint stilvolles Wohnen, moderne Technik und ein durchdachtes Raumkonzept auf höchstem Niveau. Ausstattung: - Hochwertige Designküche mit Premium-Geräte",
+   "detail_geladen": true,
+   "kosten": {
+    "kalt": 1155.0,
+    "betriebskosten": 200.0,
+    "energie_monat": 183,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "gas",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": 1355.0,
+    "heizkosten_laut_anzeige": 0.0,
+    "gesamt_warm_berechnet": 1538,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a"
+    ]
+   },
+   "firstSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3605644328",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wunderschoene-mietwohnung-in-dortmund-hoerde/3605644328-203-1087",
+   "titel": "Wunderschöne Mietwohnung in Dortmund-Hörde",
+   "ort": "44263 Hörde",
+   "entfernung": "3 km",
+   "flaeche": 100.0,
+   "zimmer": 4.0,
+   "kalt": 1150.0,
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffe8d6d0-8fd3-418f-8b56-25128ffe923a?rule=$_2.AUTO",
+   "anbieter": "Von Privat",
+   "aussen": {
+    "balkon": false,
+    "garten": true
+   },
+   "eg": false,
+   "nebenkosten": 225.0,
+   "heizkosten": null,
+   "warm_anzeige": 1375.0,
+   "etage": "2",
+   "verfuegbar": "ab Januar 2027",
+   "kennwert": null,
+   "klasse": null,
+   "heizung": "gas",
+   "beschreibung": "Erstbezug nach umfassender Kernsanierung – großzügige 4-Zimmer-Altbauwohnung mit ca. 100 m² in Dortmund-Hörde Zur Vermietung von privat steht eine vollständig kernsanierte 4-Zimmer-Wohnung im 2. Obergeschoss eines gepflegten 8-Parteienhauses in der Wellinghofer Straße in Dortmund-Hörde. Die Wohnung wurde umfassend erneuert und verbindet klassischen Altbaucharme mit moderner Ausstattung. Herzstück ",
+   "detail_geladen": true,
+   "kosten": {
+    "kalt": 1150.0,
+    "betriebskosten": 225.0,
+    "energie_monat": 174,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "gas",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": 1375.0,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 1549,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a"
+    ]
+   },
+   "firstSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3605413075",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/schoene-4-zimmer-wohnung-im-dortmunder-kaiserviertel-100-m-/3605413075-203-1111",
+   "titel": "Schöne 4-Zimmer-Wohnung im Dortmunder Kaiserviertel | 100 m²",
+   "ort": "44135 Innenstadt-Ost",
+   "entfernung": "5 km",
+   "flaeche": 100.0,
+   "zimmer": 4.0,
+   "kalt": 1200.0,
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd5ba551-8a42-45b4-ae50-e3510fce63ca?rule=$_2.AUTO",
+   "anbieter": "Von Privat",
+   "aussen": {
+    "balkon": true
+   },
+   "eg": false,
+   "nebenkosten": 250.0,
+   "heizkosten": 200.0,
+   "warm_anzeige": 1650.0,
+   "etage": "1",
+   "verfuegbar": "ab Februar 2027",
+   "kennwert": null,
+   "klasse": null,
+   "heizung": null,
+   "beschreibung": "Diese attraktive Wohnung befindet sich im 1. Obergeschoss eines gepflegten Mehrfamilienhauses in der Kronprinzenstraße 59. Sie verfügt über ein großzügiges Wohnzimmer, ein Schlafzimmer sowie zwei weitere Zimmer, die sich ideal als Kinder-, Arbeits- oder Gästezimmer eignen. Das Tageslichtbad mit Dusche, ein separates Gäste-WC und ein Balkon sorgen für zusätzlichen Wohnkomfort. Die Einbauküche sowie",
+   "detail_geladen": true,
+   "kosten": {
+    "kalt": 1200.0,
+    "betriebskosten": 250.0,
+    "energie_monat": 174,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": 1650.0,
+    "heizkosten_laut_anzeige": 200.0,
+    "gesamt_warm_berechnet": 1624,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen"
+    ]
+   },
+   "firstSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "iw:2taar5a",
+   "quelle": "Immowelt",
+   "url": "https://www.immowelt.de/expose/2taar5a",
+   "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
+   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "entfernung": "",
+   "flaeche": null,
+   "zimmer": 5.0,
+   "kalt": null,
+   "bild": null,
+   "anbieter": "Bitte aktivieren Sie JavaScript",
+   "aussen": {
+    "terrasse": true,
+    "garten": true
+   },
+   "eg": true,
+   "heizung": null,
+   "kosten": {
+    "kalt": null,
+    "betriebskosten": null,
+    "energie_monat": null,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": null,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "aktiv": true
+  },
   {
    "id": "ka:3593673608",
    "quelle": "Kleinanzeigen",
@@ -76,7 +248,7 @@
    "flaeche": 100.0,
    "zimmer": 4.0,
    "kalt": 1220.0,
-   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae3c64e9-333e-49f0-9e9d-8f8e782bc830?rule=$_1.AUTO",
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae3c64e9-333e-49f0-9e9d-8f8e782bc830?rule=$_59.AUTO",
    "anbieter": "Von Privat",
    "aussen": {
     "balkon": true
@@ -108,7 +280,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -151,7 +323,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -193,7 +365,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -237,7 +409,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -279,7 +451,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -321,7 +493,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -368,7 +540,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -412,7 +584,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -458,7 +630,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -504,7 +676,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -549,7 +721,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -595,7 +767,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -637,7 +809,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -682,7 +854,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -725,7 +897,8 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-21T07:14:39+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-22T12:48:23+00:00"
   },
   {
    "id": "ka:3598823278",
@@ -770,7 +943,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -817,7 +990,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -862,7 +1035,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -907,7 +1080,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -952,7 +1125,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -993,7 +1166,8 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-21T07:14:39+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-22T12:48:23+00:00"
   },
   {
    "id": "ka:3581087617",
@@ -1036,7 +1210,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1076,7 +1250,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1119,7 +1293,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1164,7 +1338,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1203,7 +1377,8 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-21T07:14:39+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-22T12:48:23+00:00"
   },
   {
    "id": "iw:2tbdw5c",
@@ -1213,7 +1388,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1240,7 +1415,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1251,7 +1426,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1278,7 +1453,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1289,7 +1464,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1316,7 +1491,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1327,7 +1502,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1354,7 +1529,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1365,7 +1540,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1392,7 +1567,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1403,7 +1578,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1430,7 +1605,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1441,7 +1616,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1468,7 +1643,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1479,7 +1654,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1506,7 +1681,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1517,7 +1692,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1544,7 +1719,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1555,7 +1730,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1582,7 +1757,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1593,7 +1768,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1620,7 +1795,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1631,7 +1806,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1658,7 +1833,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1669,7 +1844,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1696,7 +1871,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1707,7 +1882,7 @@
    "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
-   "zimmer": 4.0,
+   "zimmer": 5.0,
    "kalt": null,
    "bild": null,
    "anbieter": "Bitte aktivieren Sie JavaScript",
@@ -1734,7 +1909,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true
   },
   {
@@ -1765,7 +1940,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-20T06:12:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 350.0,
    "heizkosten": null,
@@ -1809,7 +1984,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:11:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 210.0,
    "heizkosten": 0.0,
@@ -1854,7 +2029,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:10:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 160.0,
    "heizkosten": null,
@@ -1897,7 +2072,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-19T06:21:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 420.0,
    "heizkosten": null,
@@ -1940,7 +2115,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-19T06:20:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 450.0,
    "heizkosten": null,
@@ -1985,7 +2160,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:19:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2029,7 +2204,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:18:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 300.0,
    "heizkosten": null,
@@ -2073,7 +2248,7 @@
    },
    "firstSeen": "2026-12-19T06:17:00+00:00",
    "lastSeen": "2026-12-21T07:14:39+00:00",
-   "aktiv": true,
+   "aktiv": false,
    "nebenkosten": 340.0,
    "heizkosten": 150.0,
    "warm_anzeige": 1580.0,
@@ -2082,7 +2257,8 @@
    "kennwert": 78.0,
    "klasse": "C",
    "beschreibung": "Großzügige 4,5-Zimmer-Maisonette mit Waldblick in Herdecke-Westende – provisionsfrei vom Eigentümer, frei ab 01.03.2027. Wohnen auf zwei Ebenen mit viel Licht und Blick ins Grüne: Die Maisonette liegt im 3. OG und Dachgeschoss eines gepflegten Mehrfamilienhauses. Bis zur Wohnungstür fahren Sie mit dem Aufzug. WOHNEBENE (3. OG) Wohn- und Essbereich mit rund 27 m², Balkon mit Blick über die Baumwipf",
-   "detail_geladen": true
+   "detail_geladen": true,
+   "offlineSeit": "2026-12-22T12:48:23+00:00"
   },
   {
    "id": "ka:3593405916",
@@ -2118,7 +2294,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:16:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 275.0,
    "heizkosten": null,
@@ -2197,7 +2373,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:14:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2242,7 +2418,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:13:00+00:00",
-   "lastSeen": "2026-12-21T07:14:39+00:00",
+   "lastSeen": "2026-12-22T12:48:23+00:00",
    "aktiv": true,
    "nebenkosten": 110.0,
    "heizkosten": null,
