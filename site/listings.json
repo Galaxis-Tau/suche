@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T12:48:23+00:00",
+ "aktualisiert": "2026-12-23T12:27:07+00:00",
  "suche": {
   "plz": "44269",
   "radius_km": 10,
@@ -43,10 +43,10 @@
   {
    "name": "Kleinanzeigen",
    "suchlink": "https://www.kleinanzeigen.de/s-wohnung-mieten/44269/preis::2000/c203l1089r10+wohnung_mieten.qm_d:90%2C+wohnung_mieten.zimmer_d:4%2C",
-   "status": "ok",
-   "anzahl": 39,
-   "meldung": "",
-   "dauer_s": 88.7
+   "status": "blockiert",
+   "anzahl": 0,
+   "meldung": "Portal hat den automatischen Abruf abgelehnt (HTTP 403). Bitte Suchlink manuell öffnen.",
+   "dauer_s": 31.2
   },
   {
    "name": "ImmoScout24",
@@ -60,9 +60,9 @@
    "name": "Immowelt",
    "suchlink": "https://www.immowelt.de/suche/44269/wohnungen/mieten?r=10&ami=90&rmi=4&pma=2000&order=DateDesc",
    "status": "ok",
-   "anzahl": 15,
+   "anzahl": 14,
    "meldung": "",
-   "dauer_s": 7.3
+   "dauer_s": 4.8
   }
  ],
  "anzeigen": [
@@ -236,7 +236,8 @@
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
    "lastSeen": "2026-12-22T12:48:23+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-23T12:27:07+00:00"
   },
   {
    "id": "ka:3593673608",
@@ -1385,7 +1386,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2tbdw5c",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1415,7 +1416,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1423,7 +1424,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2t8d25a",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1453,7 +1454,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1461,7 +1462,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2t8mn58",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1491,7 +1492,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1499,7 +1500,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2t5rm58",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1529,7 +1530,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1537,7 +1538,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2taxp56",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1567,7 +1568,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1575,7 +1576,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2skls5p",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1605,7 +1606,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1613,7 +1614,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2suvv5l",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1643,7 +1644,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1651,7 +1652,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2sq7v5l",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1681,7 +1682,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1689,7 +1690,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2rq535p",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1719,7 +1720,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1727,7 +1728,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2sgds5h",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1757,7 +1758,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1765,7 +1766,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2s2jf5d",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1795,7 +1796,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1803,7 +1804,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2s7295h",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1833,7 +1834,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1841,7 +1842,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2tmgr5a",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1871,7 +1872,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
@@ -1879,7 +1880,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2tuub4u",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "15 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1909,7 +1910,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-23T12:27:07+00:00",
    "aktiv": true
   },
   {
