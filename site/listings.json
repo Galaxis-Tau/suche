@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T12:27:07+00:00",
+ "aktualisiert": "2026-12-24T12:35:53+00:00",
  "suche": {
   "plz": "44269",
   "radius_km": 10,
@@ -43,10 +43,10 @@
   {
    "name": "Kleinanzeigen",
    "suchlink": "https://www.kleinanzeigen.de/s-wohnung-mieten/44269/preis::2000/c203l1089r10+wohnung_mieten.qm_d:90%2C+wohnung_mieten.zimmer_d:4%2C",
-   "status": "blockiert",
-   "anzahl": 0,
-   "meldung": "Portal hat den automatischen Abruf abgelehnt (HTTP 403). Bitte Suchlink manuell öffnen.",
-   "dauer_s": 31.2
+   "status": "ok",
+   "anzahl": 36,
+   "meldung": "",
+   "dauer_s": 65.2
   },
   {
    "name": "ImmoScout24",
@@ -54,7 +54,7 @@
    "status": "blockiert",
    "anzahl": 0,
    "meldung": "Portal hat den automatischen Abruf abgelehnt (HTTP 401). Bitte Suchlink manuell öffnen.",
-   "dauer_s": 0.1
+   "dauer_s": 0.2
   },
   {
    "name": "Immowelt",
@@ -62,10 +62,47 @@
    "status": "ok",
    "anzahl": 14,
    "meldung": "",
-   "dauer_s": 4.8
+   "dauer_s": 5.1
   }
  ],
  "anzeigen": [
+  {
+   "id": "iw:2x3gf4v",
+   "quelle": "Immowelt",
+   "url": "https://www.immowelt.de/expose/2x3gf4v",
+   "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
+   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "entfernung": "",
+   "flaeche": null,
+   "zimmer": 5.0,
+   "kalt": null,
+   "bild": null,
+   "anbieter": "Bitte aktivieren Sie JavaScript",
+   "aussen": {
+    "terrasse": true,
+    "garten": true
+   },
+   "eg": true,
+   "heizung": "pellets",
+   "kosten": {
+    "kalt": null,
+    "betriebskosten": null,
+    "energie_monat": null,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": null,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "aktiv": true
+  },
   {
    "id": "ka:3605662690",
    "quelle": "Kleinanzeigen",
@@ -107,7 +144,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -152,7 +189,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -197,7 +234,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -281,7 +318,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -324,7 +361,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -367,7 +404,8 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-22T12:48:23+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-24T12:35:53+00:00"
   },
   {
    "id": "ka:3604552981",
@@ -410,7 +448,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -452,7 +490,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -494,7 +532,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -541,7 +579,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -585,7 +623,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -631,7 +669,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -678,7 +716,8 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-22T12:48:23+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-24T12:35:53+00:00"
   },
   {
    "id": "ka:3573425845",
@@ -722,7 +761,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -768,7 +807,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -810,7 +849,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -855,7 +894,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -944,7 +983,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -991,7 +1030,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1036,7 +1075,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1081,7 +1120,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1126,7 +1165,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1212,7 +1251,8 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-22T12:48:23+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-24T12:35:53+00:00"
   },
   {
    "id": "ka:2780480713",
@@ -1251,7 +1291,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1294,7 +1334,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1339,7 +1379,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1417,7 +1457,8 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-23T12:27:07+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-24T12:35:53+00:00"
   },
   {
    "id": "iw:2t8d25a",
@@ -1436,25 +1477,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1474,25 +1514,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1512,25 +1551,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1550,25 +1588,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1588,25 +1625,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1626,25 +1662,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1664,25 +1699,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1702,25 +1736,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1740,25 +1773,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1778,25 +1810,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1816,25 +1847,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1854,25 +1884,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1892,25 +1921,24 @@
     "garten": true
    },
    "eg": true,
-   "heizung": null,
+   "heizung": "pellets",
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "unbekannt",
-    "energiepreis_ct": 14.9,
+    "energietraeger": "pellets",
+    "energiepreis_ct": 8.0,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
-     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-23T12:27:07+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true
   },
   {
@@ -1941,7 +1969,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-20T06:12:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 350.0,
    "heizkosten": null,
@@ -1985,7 +2013,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:11:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 210.0,
    "heizkosten": 0.0,
@@ -2030,7 +2058,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:10:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 160.0,
    "heizkosten": null,
@@ -2073,7 +2101,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-19T06:21:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 420.0,
    "heizkosten": null,
@@ -2116,7 +2144,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-19T06:20:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 450.0,
    "heizkosten": null,
@@ -2161,7 +2189,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:19:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2205,7 +2233,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:18:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 300.0,
    "heizkosten": null,
@@ -2295,7 +2323,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:16:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 275.0,
    "heizkosten": null,
@@ -2374,7 +2402,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:14:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2419,7 +2447,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:13:00+00:00",
-   "lastSeen": "2026-12-22T12:48:23+00:00",
+   "lastSeen": "2026-12-24T12:35:53+00:00",
    "aktiv": true,
    "nebenkosten": 110.0,
    "heizkosten": null,
