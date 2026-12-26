@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T12:22:11+00:00",
+ "aktualisiert": "2026-12-26T11:46:44+00:00",
  "suche": {
   "plz": "44269",
   "radius_km": 10,
@@ -43,10 +43,10 @@
   {
    "name": "Kleinanzeigen",
    "suchlink": "https://www.kleinanzeigen.de/s-wohnung-mieten/44269/preis::2000/c203l1089r10+wohnung_mieten.qm_d:90%2C+wohnung_mieten.zimmer_d:4%2C",
-   "status": "blockiert",
-   "anzahl": 0,
-   "meldung": "Portal hat den automatischen Abruf abgelehnt (HTTP 403). Bitte Suchlink manuell öffnen.",
-   "dauer_s": 0.1
+   "status": "ok",
+   "anzahl": 36,
+   "meldung": "",
+   "dauer_s": 76.2
   },
   {
    "name": "ImmoScout24",
@@ -54,7 +54,7 @@
    "status": "blockiert",
    "anzahl": 0,
    "meldung": "Portal hat den automatischen Abruf abgelehnt (HTTP 401). Bitte Suchlink manuell öffnen.",
-   "dauer_s": 0.0
+   "dauer_s": 0.2
   },
   {
    "name": "Immowelt",
@@ -62,10 +62,58 @@
    "status": "ok",
    "anzahl": 14,
    "meldung": "",
-   "dauer_s": 7.2
+   "dauer_s": 6.7
   }
  ],
  "anzeigen": [
+  {
+   "id": "ka:3575000187",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/neu-2027-wohnungen-mit-garten-oder-grossem-balkon-kamen-methler/3575000187-203-1369",
+   "titel": "Neu 2027: Wohnungen mit Garten oder großem Balkon - Kamen Methler",
+   "ort": "59174 Kamen",
+   "entfernung": "ca. 10 km",
+   "flaeche": 100.0,
+   "zimmer": 4.0,
+   "kalt": 1680.0,
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/30/30a50828-6ff2-483e-9298-a7c6736b82e0?rule=$_2.AUTO",
+   "anbieter": "",
+   "aussen": {
+    "balkon": true,
+    "terrasse": true,
+    "garten": true
+   },
+   "eg": true,
+   "nebenkosten": null,
+   "heizkosten": null,
+   "warm_anzeige": null,
+   "etage": null,
+   "verfuegbar": "ab Dezember 2027",
+   "kennwert": null,
+   "klasse": null,
+   "heizung": null,
+   "beschreibung": "Neubau 2027 Erstbezug: Baugebiet Spiekerstraße / Hof Steinhoff 2 in Kamen Methler Wir bauen ein neues Wohnhaus im Baugebiet Spiekerstraße - Hof Steinhoff 2 Zur Vermietung stehen 6 Wohnungen mit 89 oder 105m² Wohnfläche Sie können individuell als 2, 3 bzw 4 Zimmer Wohnung gestaltet werden. Im Erdgeschoss gehört ein kleiner Garten mit Terrasse zur Alleinnutzung dazu, im 1.OG werden die Wohnungen mit",
+   "detail_geladen": true,
+   "kosten": {
+    "kalt": 1680.0,
+    "betriebskosten": 280,
+    "energie_monat": 174,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": null,
+    "heizkosten_laut_anzeige": null,
+    "gesamt_warm_berechnet": 2134,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
+     "Betriebskosten geschätzt (2.80 €/m²)"
+    ]
+   },
+   "firstSeen": "2026-12-26T11:46:44+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
+   "aktiv": true
+  },
   {
    "id": "iw:2x3gf4v",
    "quelle": "Immowelt",
@@ -100,7 +148,7 @@
     ]
    },
    "firstSeen": "2026-12-24T12:35:53+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -144,7 +192,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -189,7 +237,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -234,7 +282,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -318,7 +366,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -361,7 +409,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -448,7 +496,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -461,7 +509,7 @@
    "flaeche": 120.0,
    "zimmer": 4.0,
    "kalt": 1050.0,
-   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6b676b3d-5a59-4cdd-a6f8-b24d70d473d0?rule=$_2.AUTO",
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6b676b3d-5a59-4cdd-a6f8-b24d70d473d0?rule=$_59.AUTO",
    "anbieter": "Hausverwaltung kRONE GmbH",
    "aussen": {
     "balkon": true
@@ -490,7 +538,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -532,7 +580,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -579,7 +627,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -623,7 +671,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -669,7 +717,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -761,7 +809,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -807,7 +855,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -849,7 +897,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -894,7 +942,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -983,7 +1031,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1030,7 +1078,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1075,7 +1123,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1120,7 +1168,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1165,7 +1213,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1291,7 +1339,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1335,7 +1383,8 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-24T12:35:53+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-26T11:46:44+00:00"
   },
   {
    "id": "ka:3570178740",
@@ -1379,7 +1428,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1494,7 +1543,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1531,7 +1580,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1568,7 +1617,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1605,7 +1654,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1642,7 +1691,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1679,7 +1728,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1716,7 +1765,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1753,7 +1802,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1790,7 +1839,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1827,7 +1876,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1864,7 +1913,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1901,7 +1950,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1938,7 +1987,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-25T12:22:11+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true
   },
   {
@@ -1969,7 +2018,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-20T06:12:00+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true,
    "nebenkosten": 350.0,
    "heizkosten": null,
@@ -2013,7 +2062,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:11:00+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true,
    "nebenkosten": 210.0,
    "heizkosten": 0.0,
@@ -2058,7 +2107,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:10:00+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true,
    "nebenkosten": 160.0,
    "heizkosten": null,
@@ -2101,7 +2150,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-19T06:21:00+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true,
    "nebenkosten": 420.0,
    "heizkosten": null,
@@ -2145,7 +2194,7 @@
    },
    "firstSeen": "2026-12-19T06:20:00+00:00",
    "lastSeen": "2026-12-24T12:35:53+00:00",
-   "aktiv": true,
+   "aktiv": false,
    "nebenkosten": 450.0,
    "heizkosten": null,
    "warm_anzeige": 1900.0,
@@ -2154,7 +2203,8 @@
    "kennwert": 145.0,
    "klasse": "C",
    "beschreibung": "Terrassenwohnung mit 172qm über 3 Ebenen im Holzwickeder Süden. - keine Hunde oder Katzen (Freiläufer) - maximal 4 Personen Anmietung: Kaltmiete 1450€/Monat + Garage und/oder 1-2 Stellplätze. Ein Kaufpreis, richtet sich nach dem Durchschnittspreis für Eigentumswohnungen (~2700€/qm, Holzwickede, Kreis Unna). 140qm Wohnfläche + Mehrwert an 32qm Nutzfläche, Garage und Stellplatz.. Die Terrassenwohnun",
-   "detail_geladen": true
+   "detail_geladen": true,
+   "offlineSeit": "2026-12-26T11:46:44+00:00"
   },
   {
    "id": "ka:3589144272",
@@ -2189,7 +2239,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:19:00+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2233,7 +2283,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:18:00+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true,
    "nebenkosten": 300.0,
    "heizkosten": null,
@@ -2323,7 +2373,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:16:00+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true,
    "nebenkosten": 275.0,
    "heizkosten": null,
@@ -2402,7 +2452,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:14:00+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2447,7 +2497,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:13:00+00:00",
-   "lastSeen": "2026-12-24T12:35:53+00:00",
+   "lastSeen": "2026-12-26T11:46:44+00:00",
    "aktiv": true,
    "nebenkosten": 110.0,
    "heizkosten": null,
