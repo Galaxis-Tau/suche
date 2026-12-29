@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T14:30:23+00:00",
+ "aktualisiert": "2026-12-29T13:41:08+00:00",
  "suche": {
   "plz": "44269",
   "radius_km": 10,
@@ -44,9 +44,9 @@
    "name": "Kleinanzeigen",
    "suchlink": "https://www.kleinanzeigen.de/s-wohnung-mieten/44269/preis::2000/c203l1089r10+wohnung_mieten.qm_d:90%2C+wohnung_mieten.zimmer_d:4%2C",
    "status": "ok",
-   "anzahl": 31,
+   "anzahl": 29,
    "meldung": "",
-   "dauer_s": 76.6
+   "dauer_s": 81.4
   },
   {
    "name": "ImmoScout24",
@@ -54,15 +54,15 @@
    "status": "blockiert",
    "anzahl": 0,
    "meldung": "Portal hat den automatischen Abruf abgelehnt (HTTP 401). Bitte Suchlink manuell öffnen.",
-   "dauer_s": 0.2
+   "dauer_s": 0.3
   },
   {
    "name": "Immowelt",
    "suchlink": "https://www.immowelt.de/suche/44269/wohnungen/mieten?r=10&ami=90&rmi=4&pma=2000&order=DateDesc",
    "status": "ok",
-   "anzahl": 14,
+   "anzahl": 13,
    "meldung": "",
-   "dauer_s": 5.5
+   "dauer_s": 5.6
   }
  ],
  "anzeigen": [
@@ -111,7 +111,7 @@
     ]
    },
    "firstSeen": "2026-12-26T11:46:44+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -119,7 +119,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2x3gf4v",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -148,7 +148,7 @@
     ]
    },
    "firstSeen": "2026-12-24T12:35:53+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -192,7 +192,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -237,7 +237,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -282,7 +282,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -334,7 +334,7 @@
    "flaeche": 100.0,
    "zimmer": 4.0,
    "kalt": 1220.0,
-   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae3c64e9-333e-49f0-9e9d-8f8e782bc830?rule=$_59.AUTO",
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae3c64e9-333e-49f0-9e9d-8f8e782bc830?rule=$_1.AUTO",
    "anbieter": "Von Privat",
    "aussen": {
     "balkon": true
@@ -366,7 +366,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -409,7 +409,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -582,7 +582,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -629,7 +629,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -673,7 +673,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -719,7 +719,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -811,7 +811,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -857,7 +857,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -899,7 +899,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -944,7 +944,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1033,7 +1033,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1080,7 +1080,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1125,7 +1125,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1170,7 +1170,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1342,7 +1342,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1431,7 +1431,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1517,7 +1517,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2t8d25a",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1546,7 +1546,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1554,7 +1554,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2t8mn58",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1583,7 +1583,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1591,7 +1591,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2t5rm58",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1620,7 +1620,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1628,7 +1628,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2taxp56",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1657,7 +1657,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1665,7 +1665,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2skls5p",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1694,7 +1694,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1702,7 +1702,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2suvv5l",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1731,7 +1731,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1739,7 +1739,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2sq7v5l",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1768,7 +1768,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1776,7 +1776,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2rq535p",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1805,7 +1805,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1813,7 +1813,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2sgds5h",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1842,7 +1842,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1880,14 +1880,15 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-28T14:30:23+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-29T13:41:08+00:00"
   },
   {
    "id": "iw:2s7295h",
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2s7295h",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1916,7 +1917,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1924,7 +1925,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2tmgr5a",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1953,7 +1954,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -1961,7 +1962,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2tuub4u",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "14 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1990,7 +1991,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true
   },
   {
@@ -2021,7 +2022,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-20T06:12:00+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true,
    "nebenkosten": 350.0,
    "heizkosten": null,
@@ -2065,7 +2066,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:11:00+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true,
    "nebenkosten": 210.0,
    "heizkosten": 0.0,
@@ -2110,7 +2111,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:10:00+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true,
    "nebenkosten": 160.0,
    "heizkosten": null,
@@ -2153,7 +2154,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-19T06:21:00+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true,
    "nebenkosten": 420.0,
    "heizkosten": null,
@@ -2242,7 +2243,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:19:00+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2377,7 +2378,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:16:00+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true,
    "nebenkosten": 275.0,
    "heizkosten": null,
@@ -2456,7 +2457,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:14:00+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2501,7 +2502,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:13:00+00:00",
-   "lastSeen": "2026-12-28T14:30:23+00:00",
+   "lastSeen": "2026-12-29T13:41:08+00:00",
    "aktiv": true,
    "nebenkosten": 110.0,
    "heizkosten": null,
