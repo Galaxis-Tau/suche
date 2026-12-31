@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T12:56:15+00:00",
+ "aktualisiert": "2026-12-31T13:15:01+00:00",
  "suche": {
   "plz": "44269",
   "radius_km": 10,
@@ -46,7 +46,7 @@
    "status": "ok",
    "anzahl": 30,
    "meldung": "",
-   "dauer_s": 74.9
+   "dauer_s": 97.0
   },
   {
    "name": "ImmoScout24",
@@ -60,12 +60,97 @@
    "name": "Immowelt",
    "suchlink": "https://www.immowelt.de/suche/44269/wohnungen/mieten?r=10&ami=90&rmi=4&pma=2000&order=DateDesc",
    "status": "ok",
-   "anzahl": 13,
+   "anzahl": 12,
    "meldung": "",
-   "dauer_s": 6.3
+   "dauer_s": 7.6
   }
  ],
  "anzeigen": [
+  {
+   "id": "ka:3611850053",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/grosse-4-zimmer-wohnung-in-dortmund-alt-scharnhorst-frei-/3611850053-203-1095",
+   "titel": "Große 4-Zimmer-Wohnung in Dortmund Alt-Scharnhorst frei!",
+   "ort": "44328 Scharnhorst",
+   "entfernung": "7 km",
+   "flaeche": 103.5,
+   "zimmer": 4.5,
+   "kalt": 818.0,
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a152a00-0ef9-47d8-95c9-600a3df6dba1?rule=$_1.AUTO",
+   "anbieter": "Vivawest Wohnen GmbH",
+   "aussen": {
+    "balkon": true
+   },
+   "eg": true,
+   "nebenkosten": 303.0,
+   "heizkosten": 110.0,
+   "warm_anzeige": null,
+   "etage": "0",
+   "verfuegbar": null,
+   "kennwert": 145.0,
+   "klasse": "E",
+   "heizung": "fernwaerme",
+   "beschreibung": "Die mehrgeschossigen im grünen gelegenen Häuser aus dem Baujahr 1956 wurden im Jahr 2014 modernisiert und verfügen über eine ansprechende Fassade und Gegensprechanlage. Die Wohnung liegt im Erdgeschoss des Mehrfamilienhauses und ist vor allem für Familien mit 2 Kindern geeignet. Nach dem Absenden des Kontaktformulars nehmen wir per E-Mail Kontakt mit Ihnen auf. Wir bitten Sie, Ihre Daten über den ",
+   "detail_geladen": true,
+   "kosten": {
+    "kalt": 818.0,
+    "betriebskosten": 303.0,
+    "energie_monat": 213,
+    "energie_kwh_m2a": 145.0,
+    "energietraeger": "fernwaerme",
+    "energiepreis_ct": 17.0,
+    "warm_laut_anzeige": 1231.0,
+    "heizkosten_laut_anzeige": 110.0,
+    "gesamt_warm_berechnet": 1334,
+    "annahmen": []
+   },
+   "firstSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "aktiv": true
+  },
+  {
+   "id": "ka:3588040360",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnung-zu-vermieten-in-dortmund-brechten-/3588040360-203-1097",
+   "titel": "Wohnung zu vermieten in Dortmund-Brechten!",
+   "ort": "44339 Eving",
+   "entfernung": "ca. 10 km",
+   "flaeche": 125.0,
+   "zimmer": 4.5,
+   "kalt": 1350.0,
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/63/63eb0540-7c41-407b-acad-1f749aa8a626?rule=$_2.AUTO",
+   "anbieter": "Von Privat",
+   "aussen": {},
+   "eg": false,
+   "nebenkosten": 150.0,
+   "heizkosten": 250.0,
+   "warm_anzeige": 1750.0,
+   "etage": "2",
+   "verfuegbar": "ab Dezember 2026",
+   "kennwert": null,
+   "klasse": null,
+   "heizung": null,
+   "beschreibung": "Wir vermieten eine schöne, großzügige 4,5-Zimmer-Wohnung mit ca. 125 m² Wohnfläche in einer ruhigen Gegend in der Umgebung von Brechten. Ausstattung: * 4 Zimmer plus Wohnzimmer * Große Küche * Badezimmer mit Dusche * Großzügige Wohnfläche von 125 m² * Ruhige Wohnlage Bei Interesse oder weiteren Fragen gerne direkt eine private Nachricht schreiben!",
+   "detail_geladen": true,
+   "kosten": {
+    "kalt": 1350.0,
+    "betriebskosten": 150.0,
+    "energie_monat": 217,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": 1750.0,
+    "heizkosten_laut_anzeige": 250.0,
+    "gesamt_warm_berechnet": 1717,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen"
+    ]
+   },
+   "firstSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "aktiv": true
+  },
   {
    "id": "ka:3575000187",
    "quelle": "Kleinanzeigen",
@@ -111,7 +196,7 @@
     ]
    },
    "firstSeen": "2026-12-26T11:46:44+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -149,7 +234,8 @@
    },
    "firstSeen": "2026-12-24T12:35:53+00:00",
    "lastSeen": "2026-12-30T12:56:15+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-31T13:15:01+00:00"
   },
   {
    "id": "ka:3605662690",
@@ -192,7 +278,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -237,7 +323,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -282,7 +368,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -366,7 +452,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -409,7 +495,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -583,7 +669,8 @@
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
    "lastSeen": "2026-12-30T12:56:15+00:00",
-   "aktiv": true
+   "aktiv": false,
+   "offlineSeit": "2026-12-31T13:15:01+00:00"
   },
   {
    "id": "ka:3601210328",
@@ -629,7 +716,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -673,7 +760,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -719,7 +806,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -811,7 +898,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -857,7 +944,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -899,7 +986,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -944,7 +1031,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1033,7 +1120,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1080,7 +1167,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1125,7 +1212,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1170,7 +1257,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1342,7 +1429,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1431,7 +1518,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1517,7 +1604,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2t8d25a",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1529,24 +1616,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1554,7 +1642,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2t8mn58",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1566,24 +1654,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1591,7 +1680,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2t5rm58",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1603,24 +1692,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1628,7 +1718,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2taxp56",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1640,24 +1730,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1665,7 +1756,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2skls5p",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1677,24 +1768,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1702,7 +1794,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2suvv5l",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1714,24 +1806,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1739,7 +1832,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2sq7v5l",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1751,24 +1844,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1776,7 +1870,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2rq535p",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1788,24 +1882,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1813,7 +1908,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2sgds5h",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1825,24 +1920,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1888,7 +1984,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2s7295h",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1900,24 +1996,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1925,7 +2022,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2tmgr5a",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1937,24 +2034,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -1962,7 +2060,7 @@
    "quelle": "Immowelt",
    "url": "https://www.immowelt.de/expose/2tuub4u",
    "titel": "Der Funktionsumfang und die Benutzerfreundlichkeit dieser Seite ist im Moment stark eingeschrÃ¤nkt, da JavaScript nicht aktiviert ist.",
-   "ort": "13 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
+   "ort": "12 Wohnungen zur Miete in 44269 Dortmund (+ 10 km)",
    "entfernung": "",
    "flaeche": null,
    "zimmer": 5.0,
@@ -1974,24 +2072,25 @@
     "garten": true
    },
    "eg": true,
-   "heizung": "pellets",
+   "heizung": null,
    "kosten": {
     "kalt": null,
     "betriebskosten": null,
     "energie_monat": null,
     "energie_kwh_m2a": 140,
-    "energietraeger": "pellets",
-    "energiepreis_ct": 8.0,
+    "energietraeger": "unbekannt",
+    "energiepreis_ct": 14.9,
     "warm_laut_anzeige": null,
     "heizkosten_laut_anzeige": null,
     "gesamt_warm_berechnet": null,
     "annahmen": [
      "Energiekennwert unbekannt – Annahme 140 kWh/m²a",
+     "Energieträger unbekannt – Gaspreis angenommen",
      "Betriebskosten geschätzt (2.80 €/m²)"
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true
   },
   {
@@ -2022,7 +2121,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-20T06:12:00+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true,
    "nebenkosten": 350.0,
    "heizkosten": null,
@@ -2066,7 +2165,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:11:00+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true,
    "nebenkosten": 210.0,
    "heizkosten": 0.0,
@@ -2111,7 +2210,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:10:00+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true,
    "nebenkosten": 160.0,
    "heizkosten": null,
@@ -2154,7 +2253,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-19T06:21:00+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true,
    "nebenkosten": 420.0,
    "heizkosten": null,
@@ -2243,7 +2342,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:19:00+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2378,7 +2477,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:16:00+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true,
    "nebenkosten": 275.0,
    "heizkosten": null,
@@ -2457,7 +2556,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:14:00+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2502,7 +2601,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:13:00+00:00",
-   "lastSeen": "2026-12-30T12:56:15+00:00",
+   "lastSeen": "2026-12-31T13:15:01+00:00",
    "aktiv": true,
    "nebenkosten": 110.0,
    "heizkosten": null,
