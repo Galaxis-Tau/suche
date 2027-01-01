@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T13:15:01+00:00",
+ "aktualisiert": "2027-01-01T13:46:05+00:00",
  "suche": {
   "plz": "44269",
   "radius_km": 10,
@@ -44,9 +44,9 @@
    "name": "Kleinanzeigen",
    "suchlink": "https://www.kleinanzeigen.de/s-wohnung-mieten/44269/preis::2000/c203l1089r10+wohnung_mieten.qm_d:90%2C+wohnung_mieten.zimmer_d:4%2C",
    "status": "ok",
-   "anzahl": 30,
+   "anzahl": 31,
    "meldung": "",
-   "dauer_s": 97.0
+   "dauer_s": 91.8
   },
   {
    "name": "ImmoScout24",
@@ -54,7 +54,7 @@
    "status": "blockiert",
    "anzahl": 0,
    "meldung": "Portal hat den automatischen Abruf abgelehnt (HTTP 401). Bitte Suchlink manuell öffnen.",
-   "dauer_s": 0.2
+   "dauer_s": 0.3
   },
   {
    "name": "Immowelt",
@@ -62,10 +62,54 @@
    "status": "ok",
    "anzahl": 12,
    "meldung": "",
-   "dauer_s": 7.6
+   "dauer_s": 6.9
   }
  ],
  "anzeigen": [
+  {
+   "id": "ka:3612611681",
+   "quelle": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertige-4-zimmer-penthousewohnung-in-do-eichlinghofen/3612611681-203-28091",
+   "titel": "Hochwertige 4-Zimmer-Penthousewohnung in DO-Eichlinghofen",
+   "ort": "44227 Eichlinghofen",
+   "entfernung": "9 km",
+   "flaeche": 126.0,
+   "zimmer": 4.0,
+   "kalt": 1475.0,
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1d5d3891-c1ee-4765-a8af-ef92ae05a370?rule=$_2.AUTO",
+   "anbieter": "Von Privat",
+   "aussen": {
+    "terrasse": true
+   },
+   "eg": false,
+   "nebenkosten": 220.0,
+   "heizkosten": 100.0,
+   "warm_anzeige": null,
+   "etage": "3",
+   "verfuegbar": "ab Januar 2027",
+   "kennwert": null,
+   "klasse": null,
+   "heizung": "gas",
+   "beschreibung": "Objektbeschreibung In gepflegter Wohnlage im südwestlichen Dortmunder Stadtteil Eichlinghofen (Baujahr 2013, Massivbauweise) erwartet Sie diese großzügige Maisonette-Wohnung über zwei Etagen (2. und 3. Obergeschoss) mit ca. 126 m² Wohnfläche. Eine markante Treppe mit Granitstufen verbindet beide Ebenen. Der Aufzug führt bequem von der Tiefgarage und dem Keller bis in die Wohnebene. Raumaufteilung ",
+   "detail_geladen": true,
+   "kosten": {
+    "kalt": 1475.0,
+    "betriebskosten": 220.0,
+    "energie_monat": 219,
+    "energie_kwh_m2a": 140,
+    "energietraeger": "gas",
+    "energiepreis_ct": 14.9,
+    "warm_laut_anzeige": 1795.0,
+    "heizkosten_laut_anzeige": 100.0,
+    "gesamt_warm_berechnet": 1914,
+    "annahmen": [
+     "Energiekennwert unbekannt – Annahme 140 kWh/m²a"
+    ]
+   },
+   "firstSeen": "2027-01-01T13:46:05+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
+   "aktiv": true
+  },
   {
    "id": "ka:3611850053",
    "quelle": "Kleinanzeigen",
@@ -76,7 +120,7 @@
    "flaeche": 103.5,
    "zimmer": 4.5,
    "kalt": 818.0,
-   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a152a00-0ef9-47d8-95c9-600a3df6dba1?rule=$_1.AUTO",
+   "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49f9517a-b140-48d7-bdd4-d0e749e1ded3?rule=$_1.AUTO",
    "anbieter": "Vivawest Wohnen GmbH",
    "aussen": {
     "balkon": true
@@ -105,7 +149,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-31T13:15:01+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -148,7 +192,7 @@
     ]
    },
    "firstSeen": "2026-12-31T13:15:01+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -196,7 +240,7 @@
     ]
    },
    "firstSeen": "2026-12-26T11:46:44+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -278,7 +322,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -323,7 +367,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -368,7 +412,7 @@
     ]
    },
    "firstSeen": "2026-12-22T12:48:23+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -452,7 +496,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -495,7 +539,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -716,7 +760,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -760,7 +804,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -806,7 +850,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -898,7 +942,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -944,7 +988,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -986,7 +1030,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1031,7 +1075,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1120,7 +1164,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1167,7 +1211,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1212,7 +1256,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1257,7 +1301,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1429,7 +1473,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1518,7 +1562,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1634,7 +1678,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1672,7 +1716,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1710,7 +1754,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1748,7 +1792,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1786,7 +1830,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1824,7 +1868,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1862,7 +1906,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1900,7 +1944,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -1938,7 +1982,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -2014,7 +2058,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -2052,7 +2096,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -2090,7 +2134,7 @@
     ]
    },
    "firstSeen": "2026-12-21T07:14:39+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true
   },
   {
@@ -2121,7 +2165,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-20T06:12:00+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true,
    "nebenkosten": 350.0,
    "heizkosten": null,
@@ -2142,7 +2186,7 @@
    "entfernung": "0.8 km",
    "flaeche": 126.0,
    "zimmer": 6.0,
-   "kalt": 1560.0,
+   "kalt": 1380.0,
    "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/23988a8b-8adf-410b-8277-a96424599675?rule=$_2.AUTO",
    "anbieter": "Von Privat",
    "aussen": {
@@ -2151,7 +2195,7 @@
    "eg": false,
    "heizung": "gas",
    "kosten": {
-    "kalt": 1560.0,
+    "kalt": 1380.0,
     "betriebskosten": 210.0,
     "energie_monat": 63,
     "energie_kwh_m2a": 40,
@@ -2159,13 +2203,13 @@
     "energiepreis_ct": 14.9,
     "warm_laut_anzeige": 1560.0,
     "heizkosten_laut_anzeige": 0.0,
-    "gesamt_warm_berechnet": 1833,
+    "gesamt_warm_berechnet": 1653,
     "annahmen": [
      "Energiekennwert aus Klasse A geschätzt"
     ]
    },
    "firstSeen": "2026-12-20T06:11:00+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true,
    "nebenkosten": 210.0,
    "heizkosten": 0.0,
@@ -2175,7 +2219,11 @@
    "kennwert": null,
    "klasse": "A",
    "beschreibung": "6-Zimmer-Wohnung nahe Phoenixsee | 126 m² | 2024 renoviert Zur Vermietung steht eine großzügige, 2024 renovierte 6-Zimmer-Wohnung mit ca. 126 m² Wohnfläche in attraktiver Lage nahe des Phoenixsees in Dortmund. Die Wohnung eignet sich besonders für Familien oder Paare mit entsprechendem Platzbedarf und nachweislich gesichertem, regelmäßigem Einkommen. Eckdaten * Wohnfläche: ca. 126 m² * Zimmer: 6, ",
-   "detail_geladen": true
+   "detail_geladen": true,
+   "preisAenderung": {
+    "vorher": 1560.0,
+    "am": "2027-01-01T13:46:05+00:00"
+   }
   },
   {
    "id": "ka:3583372798",
@@ -2210,7 +2258,7 @@
     ]
    },
    "firstSeen": "2026-12-20T06:10:00+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true,
    "nebenkosten": 160.0,
    "heizkosten": null,
@@ -2253,7 +2301,7 @@
     "annahmen": []
    },
    "firstSeen": "2026-12-19T06:21:00+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true,
    "nebenkosten": 420.0,
    "heizkosten": null,
@@ -2342,7 +2390,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:19:00+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2477,7 +2525,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:16:00+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true,
    "nebenkosten": 275.0,
    "heizkosten": null,
@@ -2556,7 +2604,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:14:00+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true,
    "nebenkosten": 200.0,
    "heizkosten": null,
@@ -2601,7 +2649,7 @@
     ]
    },
    "firstSeen": "2026-12-19T06:13:00+00:00",
-   "lastSeen": "2026-12-31T13:15:01+00:00",
+   "lastSeen": "2027-01-01T13:46:05+00:00",
    "aktiv": true,
    "nebenkosten": 110.0,
    "heizkosten": null,
